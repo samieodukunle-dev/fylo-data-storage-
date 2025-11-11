@@ -1,0 +1,182 @@
+/* ==== Basic Reset ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==== Page Layout ==== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: hsl(229, 57%, 11%);
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('images/bg-desktop.png')no-repeat center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ==== Main Container ==== */
+.container {
+  display: flex;
+  gap: 2rem;
+  background: url('') no-repeat bottom cente;
+  background-size: cover;
+border-radius: 15px;
+  padding: 2rem;
+}
+
+/* ==== Fylo Info Card ==== */
+.fylo-card {
+  background-color: hsl(228, 56%, 26%);
+  padding: 2rem;
+  border-radius: 10px 100px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* ==== Icons ==== */
+.icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background-color: hsl(229, 57%, 11%);
+  border-radius: 8px;
+}
+
+
+/* ==== Storage Card ==== */
+.storage-card {
+  background-color: hsl(228, 56%, 26%);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 350px;
+  position: relative;
+}
+
+.storage-card p {
+  font-size: 0.9rem;
+  color: hsl(243, 100%, 93%);
+  margin-bottom: 1rem;
+}
+
+.used {
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ==== Progress Bar ==== */
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background-color: hsl(229, 57%, 11%);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress {
+  width: 81.5%;
+  height: 100%;
+  background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+  border-radius: 12px;
+}
+
+/* ==== Range Labels ==== */
+.range {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: hsl(243, 100%, 93%);
+}
+
+/* ==== GB Left Indicator ==== */
+.storage-left {
+  position: absolute;
+  top: -25px;
+  right: 25px;
+  background: #fff;
+  color: hsl(229, 57%, 11%);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.storage-left h2 {
+  font-size: 1.5rem;
+}
+
+.storage-left span {
+  font-size: 0.8rem;
+  color: hsl(229, 7%, 55%);
+}
+
+/* ==== Mobile ==== */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .storage-left {
+    position: static;
+    margin-top: 1rem;
+    text-align: center;
+  }
+}
+
+/* === Add your custom colors, gradients, or background images below === */
+/* e.g. background-image: url('your-background.png'); */
+
+.folder {
+  background-image: url('images/icon-folder.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50%;
+}
+
+.document {
+  background-image: url('images/icon-document.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50%;
+}
+
+.cloud {
+  background-image: url('images/icon-upload.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 50%;
+}
+
+/* ==== Logo ==== */
+/* You can also style or position the logo image here */
+.logo img {
+  width: 100px; /* Adjust size */
+}
+
+/* ==== Color Palette ==== */
+/* You can replace these with your custom brand colors */
+body {
+  background-color: hsl(229, 57%, 11%); /* 🔹 change background color */
+}
+
+.fylo-card, .storage-card {
+  background-color: hsl(228, 56%, 26%); /* 🔹 card background color */
+}
+
+.progress {
+  background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%)); /* 🔹 progress bar color */
+}
